@@ -1,5 +1,3 @@
-# Training and inference with UNet
-
 This guide explains the code to replicate the results obtained with the UNet architecture. 📚
 ***
 ## Before you start

@@ -2,7 +2,7 @@ This guide explains the code to replicate the results obtained with the UNet arc
 ***
 ## Before you start
 
-Clone repo and install [requirements.txt](https://github.com/msepulvedagodoy/myocardial-perfusion-segmentation/blob/main/requirements.txt) in a [Python>=3.7.0](https://www.python.org/) environment, including [PyTorch>=1.7](https://pytorch.org/get-started/locally/). [Models](https://github.com/ultralytics/yolov5/tree/master/models) download automatically from the latest myocardial-perfusion-segmentation.
+Clone repo and install [requirements.txt](https://github.com/msepulvedagodoy/myocardial-perfusion-segmentation/blob/main/requirements.txt) in a [Python>=3.7.0](https://www.python.org/) environment, including [PyTorch>=1.7](https://pytorch.org/get-started/locally/). [Models](https://github.com/msepulvedagodoy/myocardial-perfusion-segmentation/tree/main/models) download automatically from the latest myocardial-perfusion-segmentation.
 
 ```bash
 !git clone https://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@github.com/MatiasSepulvedaGodoy/myocardial-perfusion-segmentation.git
